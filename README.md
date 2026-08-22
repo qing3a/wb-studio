@@ -1,4 +1,4 @@
-# wb-studio｜可自定义工作台插件
+# md-studio｜可自定义工作台插件
 
 通用化工作台：items（待办/笔记/任意条目）为示例领域，证明「工具面（AI 对话）与
 页面 API 双通道同源」跑通。业务逻辑封装在 Workbench 类，工具 execute 与页面 mutate
@@ -20,7 +20,7 @@
 | wb_list_items | 列出条目（按关键词/标签/完成态过滤） |
 | wb_get_item | 获取单个条目详情 |
 
-数据落 `$DSH_HOME/wb-studio/store.json`（可用 dataDir 配置覆盖），JSON 明文、原子写、
+数据落 `$DSH_HOME/md-studio/store.json`（可用 dataDir 配置覆盖），JSON 明文、原子写、
 可审计。对话里登记的数据立刻出现在工作台页面，反之亦然。
 
 ## 加载（开发）
@@ -34,7 +34,7 @@ dsh web --patch ./cordis.yml --host 127.0.0.1 --port 3199
 启动后：
 - 工作台页面：http://127.0.0.1:3199/workbench
 - AI 对话：http://127.0.0.1:3199/
-- 启动日志出现 `[wb-studio] plugin loaded!` 即加载成功
+- 启动日志出现 `[md-studio] plugin loaded!` 即加载成功
 
 ## 验证双通道同源
 
@@ -69,10 +69,10 @@ MCP，用调用方自己的 token）。需要 MCP 标准接入时，另写一个
 
 ```bash
 # 从 npm 安装（发布后）
-dsh plugin --profile web add wb-studio
+dsh plugin --profile web add md-studio
 # 或从本机目录安装
 dsh plugin --profile web add <本仓库路径>
-# cordis.patch.yml 加行：name: 'wb-studio'
+# cordis.patch.yml 加行：name: 'md-studio'
 ```
 
 ## 自定义

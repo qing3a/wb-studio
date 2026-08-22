@@ -33,7 +33,7 @@ import z from '@deepseek-ai/schemastery'
 import { defineTool } from '@deepseek-ai/dsh-tools'
 import { dshHomePath, expandHomePath } from '@deepseek-ai/dsh-home-paths'
 
-export const name = 'wb-studio'
+export const name = 'md-studio'
 export const inject = ['tools']
 
 // ---------- 插件配置 ----------
@@ -283,7 +283,7 @@ const TOOLS: ToolSpec[] = [
 // ---------- 插件入口 ----------
 
 export function apply(ctx: Context, config: Config) {
-  const dataDir = config.dataDir ? expandHomePath(config.dataDir) : dshHomePath('wb-studio')
+  const dataDir = config.dataDir ? expandHomePath(config.dataDir) : dshHomePath('md-studio')
   const wb = new Workbench(dataDir)
 
   // ① 注册工具（AI 对话可见；execute 调 wb.run → 与页面同源）
@@ -385,5 +385,5 @@ export function apply(ctx: Context, config: Config) {
     )
   })
 
-  console.log(`[wb-studio] plugin loaded! dataDir=${dataDir} tools=${TOOLS.length}`)
+  console.log(`[md-studio] plugin loaded! dataDir=${dataDir} tools=${TOOLS.length}`)
 }

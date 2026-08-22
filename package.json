@@ -1,5 +1,5 @@
 {
-  "name": "wb-studio",
+  "name": "md-studio",
   "version": "0.1.0",
   "description": "可自定义工作台插件：通用 items 示例 + 工具面/页面双通道同源 + 远程 MCP 工具自动可用。dsh 插件形态，可上架 npm。",
   "type": "module",
@@ -28,11 +28,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/qing3a/wb-studio.git"
+    "url": "git+https://github.com/qing3a/md-studio.git"
   },
-  "homepage": "https://github.com/qing3a/wb-studio#readme",
+  "homepage": "https://github.com/qing3a/md-studio#readme",
   "bugs": {
-    "url": "https://github.com/qing3a/wb-studio/issues"
+    "url": "https://github.com/qing3a/md-studio/issues"
   },
   "license": "MIT"
 }
