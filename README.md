@@ -67,8 +67,10 @@ MCP，用调用方自己的 token）。需要 MCP 标准接入时，另写一个
 
 ## 发布
 
+已发布到 npm：https://www.npmjs.com/package/md-studio
+
 ```bash
-# 从 npm 安装（发布后）
+# 从 npm 安装（一行命令，无需本机源码）
 dsh plugin --profile web add md-studio
 # 或从本机目录安装
 dsh plugin --profile web add <本仓库路径>
