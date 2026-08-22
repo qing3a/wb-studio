@@ -1,0 +1,38 @@
+{
+  "name": "wb-studio",
+  "version": "0.1.0",
+  "description": "可自定义工作台插件：通用 items 示例 + 工具面/页面双通道同源 + 远程 MCP 工具自动可用。dsh 插件形态，可上架 npm。",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src/index.ts",
+    "src/workbench.html",
+    "README.md"
+  ],
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "load:dev": "dsh web --patch ./cordis.yml --host 127.0.0.1 --port 3199"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1",
+    "@deepseek-ai/dsh-home-paths": "^0.1.0-rc.6",
+    "@deepseek-ai/dsh-tools": "^0.1.0-rc.6",
+    "@deepseek-ai/schemastery": "^3.18.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qing3a/wb-studio.git"
+  },
+  "homepage": "https://github.com/qing3a/wb-studio#readme",
+  "bugs": {
+    "url": "https://github.com/qing3a/wb-studio/issues"
+  },
+  "license": "MIT"
+}
